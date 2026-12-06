@@ -1,0 +1,19 @@
+name: dart_knowledge_graph
+description: Pure Dart scoped, source-grounded knowledge graph and isolate-enabled CSR.
+version: 0.2.1
+publish_to: none
+repository: https://github.com/hoony5/boiled-dart-knowledge-graph
+issue_tracker: https://github.com/hoony5/boiled-dart-knowledge-graph/issues
+environment:
+  sdk: ^3.13.0
+dependencies:
+  directed_graph: ^0.5.6
+  crypto: ^3.0.7
+dev_dependencies:
+  test: ^1.33.0
+  lints: ^6.0.0
+
+topics:
+  - dart
+  - graph
+  - search
